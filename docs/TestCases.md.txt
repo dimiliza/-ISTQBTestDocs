@@ -1,0 +1,40 @@
+# Test Cases – Login Functionality
+
+## TC01 – Successful Login
+**Precondition:** User has a valid account  
+**Steps:**
+1. Open the login page
+2. Enter valid username
+3. Enter valid password
+4. Click Login  
+**Expected Result:** User is redirected to the dashboard.
+
+---
+
+## TC02 – Invalid Password
+**Precondition:** User has a valid account  
+**Steps:**
+1. Open the login page
+2. Enter valid username
+3. Enter invalid password
+4. Click Login  
+**Expected Result:** Error message “Invalid credentials” is displayed.
+
+---
+
+## TC03 – Empty Fields
+**Steps:**
+1. Open the login page
+2. Leave both fields empty
+3. Click Login  
+**Expected Result:** Validation message “Username and password required.”
+
+---
+
+## TC04 – SQL Injection Attempt
+**Steps:**
+1. Open the login page
+2. Enter `' OR 1=1 --` as username
+3. Enter any password
+4. Click Login  
+**Expected Result:** Login fails; no unauthorized access.

@@ -1,0 +1,28 @@
+# Bug Report – Error When Logging In
+
+## Summary
+Blank white page appears after clicking Login.
+
+## Description
+### Steps to Reproduce:
+1. Open the login page
+2. Enter a valid username
+3. Enter a valid password
+4. Click Login
+
+### Expected Result:
+User should be redirected to the dashboard.
+
+### Actual Result:
+User receives a blank white page with no navigation options.
+
+### Environment:
+- Browser: Chrome Version 125
+- OS: Windows 11
+- MantisBT Version: 2.x
+
+### Severity:
+Major
+
+### Priority:
+High
